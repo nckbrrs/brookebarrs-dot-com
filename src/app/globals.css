@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+/* This site was first built on Squarespace, and is rebuilt here to look the same. The numbers below
+   are Squarespace's, measured off the live site, so the two line up pixel for pixel. */
+
+/* Squarespace swaps to the mobile header below 800px, and on touch screens up to 1024px. */
+@custom-variant header-mobile {
+  @media only screen and (pointer: coarse) and (max-width: 1024px), screen and (max-width: 799px) {
+    @slot;
+  }
+}
+
+@theme {
+  --color-bone: #f7f9f9;
+  --color-coral: #c97767;
+  --color-teal: #a7ccd1;
+  --color-periwinkle: #7c90b6;
+  --color-navy: #283d63;
+
+  /* IvyMode comes from Adobe Fonts (see layout.tsx); Montserrat from Google via next/font. */
+  --font-heading: "ivymode", Georgia, serif;
+  --font-body: var(--font-montserrat);
+
+  --ease-flex: cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+/* Squarespace's fluid type. Sizes are a "value" (Squarespace's own unit): on phones held upright
+   the size scales with the screen's height, everywhere else with its width, capped near 1800px.
+   fluid-[3.3] is a heading 2, fluid-[1.1] body copy, and so on. */
+@utility fluid-* {
+  --fluid: --value([number], number);
+  font-size: calc((var(--fluid) - 1) * 0.012 * min(100vh, 900px) + 1rem);
+  @media screen and (min-width: 768px), screen and (orientation: landscape) {
+    font-size: min(
+      calc((var(--fluid) - 1) * 1.2vw + 1rem),
+      max(calc((var(--fluid) - 1) * 21.6px + 1rem), calc(var(--fluid) * 1rem))
+    );
+  }
+}
+
+/* Headings get tighter the bigger they are. */
+@utility heading-* {
+  --fluid: --value([number], number);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: calc(1.4em * (1 + (1 - var(--fluid)) / 25));
+}
+
+/* Squarespace's "fluid engine": a 24-column grid on desktop and 8 on mobile, between page gutters,
+   with rows that grow with the page. A section sets --rows / --rows-md and --gap, and its blocks
+   are placed with grid-area. */
+@utility fluid-grid {
+  --gap: 11px;
+  --gutter: calc(6vw - var(--gap));
+  display: grid;
+  position: relative;
+  gap: var(--gap);
+  grid-template-rows: repeat(var(--rows), minmax(24px, auto));
+  grid-template-columns:
+    minmax(var(--gutter), 1fr)
+    repeat(8, minmax(0, calc((1800px - var(--gap) * 7) / 8)))
+    minmax(var(--gutter), 1fr);
+  overflow-x: clip;
+  @media (min-width: 768px) {
+    --gutter: calc(9vw - var(--gap));
+    grid-template-rows: repeat(var(--rows-md), minmax(calc(min(1800px, 82vw) * 0.0215), auto));
+    grid-template-columns:
+      minmax(var(--gutter), 1fr)
+      repeat(24, minmax(0, calc((1800px - var(--gap) * 23) / 24)))
+      minmax(var(--gutter), 1fr);
+  }
+}
+
+/* Squarespace's "petal" buttons: square corners but two, and a 2px border that wipes up on hover. */
+@utility petal-button {
+  position: relative;
+  border-radius: 16px 0;
+  padding: 0.5em 1.9em;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: normal;
+  white-space: nowrap;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 2px solid var(--petal-border, currentColor);
+    border-radius: inherit;
+    clip-path: polygon(-2% 102%, 102% 102%, 102% 102%, -2% 102%);
+    transition: clip-path 0.6s var(--ease-flex);
+  }
+  &:hover::before {
+    clip-path: polygon(-2% -2%, 102% -2%, 102% 102%, -2% 102%);
+  }
+}
+
+/* Squarespace's load-in: things rise 2vh and fade in once they scroll into view. See <Reveal>. */
+@utility reveal {
+  opacity: 0;
+  transform: translateY(2vh);
+  transition:
+    opacity 0.65s var(--ease-flex),
+    transform 0.65s var(--ease-flex);
+  &[data-shown] {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply fluid-[1.1] bg-bone font-body leading-[1.5em] text-navy;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  p {
+    margin: 0;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
