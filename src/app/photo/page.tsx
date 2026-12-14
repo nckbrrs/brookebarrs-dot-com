@@ -68,6 +68,7 @@ export default function Photo() {
               fill
               preload={i === 0}
               sizes="100vw"
+              placeholder="blur"
               className="object-cover"
               style={{ objectPosition: kind.position }}
             />

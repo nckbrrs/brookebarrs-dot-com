@@ -33,7 +33,7 @@ export function ProjectHero({
     <section className="relative bg-navy pt-[3.3vmax] pb-[calc(3.3vmax+6vw)] text-bone">
       {/* The photo runs up behind the header, as on the old site, so it crops the same. */}
       <div className="absolute inset-x-0 bottom-0 -top-(--header-height)">
-        <Image src={image} alt="" fill preload sizes="100vw" className="object-cover" style={{ objectPosition: position }} />
+        <Image src={image} alt="" fill preload sizes="100vw" placeholder="blur" className="object-cover" style={{ objectPosition: position }} />
         {overlay > 0 && <div className="absolute inset-0 bg-navy" style={{ opacity: overlay }} />}
       </div>
       <div className={cn("fluid-grid", rows, className)}>

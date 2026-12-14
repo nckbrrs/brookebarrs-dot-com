@@ -69,7 +69,7 @@ export default function About() {
         <div className="mx-auto max-w-[1800px] px-[6vw] py-[calc(6.6vmax+17px)] md:flex md:items-start md:px-[9vw] md:py-[6.6vmax]">
           {/* Squarespace's "vertical right-leaning oval" image shape. */}
           <div className="reveal relative aspect-2/3 [clip-path:url(#oval)] md:w-[46.5%] md:shrink-0">
-            <Image src={brooke} alt="Brooke standing under a cherry tree in blossom" fill sizes="(max-width: 767px) 88vw, 38vw" preload className="object-cover" />
+            <Image src={brooke} alt="Brooke standing under a cherry tree in blossom" fill sizes="(max-width: 767px) 88vw, 38vw" preload placeholder="blur" className="object-cover" />
           </div>
           <svg width="0" height="0" className="absolute">
             <clipPath id="oval" clipPathUnits="objectBoundingBox">
@@ -109,7 +109,7 @@ export default function About() {
               <div key={title}>
                 <div className="p-[17px]">
                   <div className={`reveal relative ${aspect}`}>
-                    <Image src={icon} alt="" fill sizes="(max-width: 767px) 70vw, 20vw" className="object-cover" />
+                    <Image src={icon} alt="" fill sizes="(max-width: 767px) 70vw, 20vw" placeholder="blur" className="object-cover" />
                   </div>
                 </div>
                 <div className="p-[17px]">

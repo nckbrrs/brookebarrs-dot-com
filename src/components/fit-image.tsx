@@ -23,6 +23,7 @@ export function FitImage({
         src={src}
         alt={alt}
         sizes={sizes}
+        placeholder={src.blurDataURL ? "blur" : "empty"}
         style={{ width: `min(100cqw, 100cqh * ${src.width / src.height})` }}
         className={cn("h-auto", imgClassName)}
       />

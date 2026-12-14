@@ -105,6 +105,10 @@
     opacity: 1;
     transform: none;
   }
+  /* Photos come in faster than the old site's, so they don't feel slow to appear. */
+  &:has(img, video) {
+    transition-duration: 0.25s;
+  }
   @media (prefers-reduced-motion: reduce) {
     opacity: 1;
     transform: none;

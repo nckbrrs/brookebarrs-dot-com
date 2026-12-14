@@ -35,7 +35,7 @@ export default function Home() {
           {/* Fits the largest 2:3 arch it can inside its area. */}
           <div className="reveal z-2 flex items-center justify-center [container-type:size] [grid-area:1/7/8/10] md:[grid-area:2/15/18/25]">
             <div className="relative aspect-2/3 w-[min(100cqw,100cqh*2/3)] [clip-path:url(#arch)]">
-              <Image src={headshot} alt="Brooke Barrs" fill sizes="(max-width: 767px) 33vw, 30vw" preload className="object-cover" />
+              <Image src={headshot} alt="Brooke Barrs" fill sizes="(max-width: 767px) 33vw, 30vw" preload placeholder="blur" className="object-cover" />
             </div>
             <svg width="0" height="0" className="absolute">
               <clipPath id="arch" clipPathUnits="objectBoundingBox">
@@ -56,7 +56,7 @@ export default function Home() {
         <div className="fluid-grid [--gap:0px] [--rows-md:14] [--rows:33]">
           {work.map(({ src, alt, area }) => (
             <div key={src.src} className={`reveal relative ${area}`}>
-              <Image src={src} alt={alt} fill sizes="(max-width: 767px) 100vw, 25vw" className="object-cover" />
+              <Image src={src} alt={alt} fill sizes="(max-width: 767px) 100vw, 25vw" placeholder="blur" className="object-cover" />
             </div>
           ))}
         </div>

@@ -1,5 +1,12 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {};
+const nextConfig: NextConfig = {
+  images: {
+    // Keep resized photos cached for 31 days, not 4 hours. Photos in /public carry no cache
+    // lifetime of their own, so on a quiet site most visits would otherwise wait for a fresh resize.
+    // (A photo replaced under the same file name can show the old copy for up to that long.)
+    minimumCacheTTL: 2678400,
+  },
+};
 
 export default nextConfig;

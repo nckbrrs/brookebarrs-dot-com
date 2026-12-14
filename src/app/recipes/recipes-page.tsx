@@ -2,18 +2,22 @@ import Image from "next/image";
 import Link from "next/link";
 import { Marquee } from "@/components/marquee";
 import { WaveDivider } from "@/components/wave-divider";
+import { blurPlaceholder } from "@/lib/blur-placeholder";
 import { categoryHref, type Recipe } from "@/lib/recipes";
 import { RecipeList } from "./recipe-list";
 
 // /recipes and each /recipes/category/<name> are the same page; a category only narrows the grid.
-export function RecipesPage({ recipes }: { recipes: Recipe[] }) {
+const hero = "/images/recipes/hero-croissants.jpg";
+
+export async function RecipesPage({ recipes }: { recipes: Recipe[] }) {
+  const blurDataURL = await blurPlaceholder(hero);
   return (
     <>
       {/* On the old site the photo also ran up behind the (fixed) header, so it reaches up by the
           header's height to crop the same. */}
       <section className="relative flex min-h-[calc(66vh-var(--header-height))] flex-col justify-center overflow-hidden pt-[6.6vmax] pb-[calc(6.6vmax+6vw)] text-bone">
         <div className="absolute inset-x-0 -top-(--header-height) bottom-0">
-          <Image src="/images/recipes/hero-croissants.jpg" alt="" fill sizes="100vw" preload className="object-cover" />
+          <Image src={hero} alt="" fill sizes="100vw" preload placeholder="blur" blurDataURL={blurDataURL} className="object-cover" />
           <div className="absolute inset-0 bg-navy/15" />
         </div>
         <div className="fluid-grid [--rows-md:7] [--rows:4]">

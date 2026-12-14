@@ -2,12 +2,14 @@ import { Fragment } from "react";
 import Image from "next/image";
 import { GalleryStrips } from "@/components/gallery-strips";
 import type { Gallery } from "@/content/galleries";
+import { blurPlaceholder } from "@/lib/blur-placeholder";
 import { cn } from "@/lib/utils";
 
 // /weddings, /couples-families and /event-photography: a hero, then each shoot's heading and its
 // photos.
-export function PhotoGallery({ gallery }: { gallery: Gallery }) {
+export async function PhotoGallery({ gallery }: { gallery: Gallery }) {
   const { hero } = gallery;
+  const blurDataURL = await blurPlaceholder(hero.src);
   return (
     <>
       <section
@@ -16,7 +18,7 @@ export function PhotoGallery({ gallery }: { gallery: Gallery }) {
         className="relative isolate flex min-h-[calc(66vh-var(--header-height))] items-center justify-center px-[6vw] py-[6.6vmax] text-bone md:px-[9vw]"
       >
         <div className="absolute inset-x-0 -top-(--header-height) bottom-0 -z-10">
-          <Image src={hero.src} alt="" fill preload sizes="100vw" className="object-cover" style={{ objectPosition: hero.position }} />
+          <Image src={hero.src} alt="" fill preload sizes="100vw" placeholder="blur" blurDataURL={blurDataURL} className="object-cover" style={{ objectPosition: hero.position }} />
           <div className="absolute inset-0 bg-periwinkle opacity-15" />
         </div>
         <h2 className="heading-[3.3] fluid-[3.3] text-center">{gallery.heading}</h2>
