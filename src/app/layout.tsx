@@ -5,12 +5,14 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { RevealOnScroll } from "@/components/reveal-on-scroll";
 
-// Montserrat (OFL, see fonts/montserrat-OFL.txt): the same variable-weight latin file the old site
-// served, so text sits exactly as it did. It has no "→"; like the old site, the browser picks a
-// system font for that, so there's deliberately no fallback here.
+// Montserrat (OFL, see fonts/montserrat-OFL.txt): the same variable-weight latin files, upright and
+// italic, the old site served, so text sits exactly as it did. They have no "→"; like the old site,
+// the browser picks a system font for that, so there's deliberately no fallback here.
 const montserrat = localFont({
-  src: "./fonts/montserrat-latin.woff2",
-  weight: "100 900",
+  src: [
+    { path: "./fonts/montserrat-latin.woff2", weight: "100 900", style: "normal" },
+    { path: "./fonts/montserrat-latin-italic.woff2", weight: "100 900", style: "italic" },
+  ],
   variable: "--font-montserrat",
   adjustFontFallback: false,
   fallback: [],

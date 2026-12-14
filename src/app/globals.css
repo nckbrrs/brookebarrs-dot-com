@@ -111,6 +111,16 @@
   }
 }
 
+/* The header's height, for first sections that ran their photo up behind the old floating header.
+   The header measures itself and overwrites this once it's on screen; until then, this estimate (exact
+   on phones and at 1280–1920px, a little off where the desktop nav wraps) keeps the first paint close. */
+:root {
+  --header-height: calc(2.9167vw + 70.53px);
+  @variant header-mobile {
+    --header-height: calc(12vw + 62px);
+  }
+}
+
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;

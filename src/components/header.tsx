@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { contact, nav } from "@/content/links";
 import { cn } from "@/lib/utils";
 
@@ -9,8 +10,10 @@ import { cn } from "@/lib/utils";
 // you're scrolling; it comes back only near the top, as on the old site. Sticky rather than fixed
 // so it keeps its own space at the top of the page, and the first section starts below it.
 export function Header() {
+  const ref = useRef<HTMLElement>(null);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     function onScroll() {
@@ -21,12 +24,24 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Publishes the exact height as --header-height (see globals.css), which changes with the width.
+  useEffect(() => {
+    const header = ref.current;
+    if (!header) return;
+    const observer = new ResizeObserver(() => {
+      document.documentElement.style.setProperty("--header-height", `${header.offsetHeight}px`);
+    });
+    observer.observe(header);
+    return () => observer.disconnect();
+  }, []);
+
   useEffect(() => {
     document.documentElement.style.overflow = open ? "hidden" : "";
   }, [open]);
 
   return (
     <header
+      ref={ref}
       className={cn(
         "sticky top-0 z-50 bg-bone px-[9vw] py-[1.2vw] leading-[1em] transition-[translate] duration-140 ease-[ease-in-out]",
         "header-mobile:p-[6vw]",
@@ -55,7 +70,11 @@ export function Header() {
               <li key={link.href} className={cn("flex", i > 0 && "ml-[1.9vw]")}>
                 <Link
                   href={link.href}
-                  className="fluid-[0.9] relative py-[0.1em] leading-[2em] tracking-[0.16em] uppercase after:absolute after:bottom-[0.1em] after:left-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-current after:transition-transform after:duration-600 after:ease-flex hover:after:origin-left hover:after:scale-x-100"
+                  className={cn(
+                    "fluid-[0.9] relative py-[0.1em] leading-[2em] tracking-[0.16em] uppercase after:absolute after:bottom-[0.1em] after:left-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-current after:transition-transform after:duration-600 after:ease-flex hover:after:origin-left hover:after:scale-x-100",
+                    // The page you're on, or one inside it, keeps its underline.
+                    (pathname === link.href || pathname.startsWith(`${link.href}/`)) && "after:scale-x-100",
+                  )}
                 >
                   {link.label}
                 </Link>
