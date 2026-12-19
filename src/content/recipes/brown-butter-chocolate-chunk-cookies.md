@@ -6,11 +6,11 @@ image:
   src: /images/recipes/brown-butter-chocolate-chunk-cookies/cover.jpg
   width: 1500
   height: 843
-  alt: Brown Butter Chocolate Chunk Cookies
+  alt: Brown butter chocolate chunk cookies with crackled tops and melted dark chocolate pools
 ---
 #### <span class="periwinkle">You won’t be able to stop at one</span>
 
-![](/images/recipes/brown-butter-chocolate-chunk-cookies/chocolatecookies.jpg "1500x843")
+![Golden chocolate chunk cookies with melted dark chocolate pools on a white surface](/images/recipes/brown-butter-chocolate-chunk-cookies/chocolatecookies.jpg "1500x843")
 
 ***Yields 25 cookies***
 

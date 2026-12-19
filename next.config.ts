@@ -7,6 +7,17 @@ const nextConfig: NextConfig = {
     // (A photo replaced under the same file name can show the old copy for up to that long.)
     minimumCacheTTL: 2678400,
   },
+  // Both addresses serve the site, so www sends people (and search engines) to the one real address.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.brookebarrs.com" }],
+        destination: "https://brookebarrs.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

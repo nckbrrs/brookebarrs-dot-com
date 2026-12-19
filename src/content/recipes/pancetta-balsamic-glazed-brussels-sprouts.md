@@ -6,10 +6,10 @@ image:
   src: /images/recipes/pancetta-balsamic-glazed-brussels-sprouts/cover.jpg
   width: 1500
   height: 999
-  alt: Pancetta & Balsamic Glazed Brussels Sprouts
+  alt: Roasted Brussels sprouts with diced pancetta and grated cheese in a dark bowl
 pinIt: true
 ---
-![](/images/recipes/pancetta-balsamic-glazed-brussels-sprouts/dinner-bf-9.jpg "1500x843")
+![Overhead view of glazed Brussels sprouts topped with pancetta and cheese in a dark bowl](/images/recipes/pancetta-balsamic-glazed-brussels-sprouts/dinner-bf-9.jpg "1500x843")
 
 #### <span class="periwinkle">An instant crowd-pleaser!</span>
 

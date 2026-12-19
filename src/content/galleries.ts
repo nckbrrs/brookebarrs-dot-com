@@ -1,3 +1,5 @@
+import altText from "./photo-alt.json";
+
 export type Photo = {
   src: string;
   width: number;
@@ -34,7 +36,9 @@ function photos(gallery: string, title: string, list: [file: string, width: numb
     src: `${root}/${gallery}/${file}`,
     width,
     height,
-    alt: `${title}, photo ${i + 1} of ${list.length}`,
+    // A description of what's in each photo (photo-alt.json, keyed "<gallery>/<file>"); a photo added
+    // without one falls back to its shoot's name and place in the set.
+    alt: (altText as Record<string, string>)[`${gallery}/${file}`] ?? `${title}, photo ${i + 1} of ${list.length}`,
   }));
 }
 

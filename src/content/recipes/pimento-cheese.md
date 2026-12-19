@@ -6,10 +6,10 @@ image:
   src: /images/recipes/pimento-cheese/cover.jpg
   width: 1500
   height: 999
-  alt: Pimento Cheese
+  alt: Bowl of pimento cheese beside a plate of round crackers
 pinIt: true
 ---
-![](/images/recipes/pimento-cheese/newedit-bf-16.jpg "1500x843")
+![Pimento cheese spread on round crackers on a small plate, with a bowl and more crackers](/images/recipes/pimento-cheese/newedit-bf-16.jpg "1500x843")
 
 #### <span class="periwinkle">The simplest, most delicious southern spread.</span>
 
@@ -29,7 +29,7 @@ Texas Pete
 
 Chili powder
 
-![](/images/recipes/pimento-cheese/dinner-bf-12.jpg "1500x843")
+![Open burger with pimento cheese on the top bun, patty, pickled red onion and lettuce](/images/recipes/pimento-cheese/dinner-bf-12.jpg "1500x843")
 
 ### **Instructions**
 

@@ -6,10 +6,10 @@ image:
   src: /images/recipes/nutty-granola-bars/cover.jpg
   width: 1500
   height: 999
-  alt: Nutty Granola Bars
+  alt: Chocolate-topped granola bars drizzled with peanut butter, cut into bars on a yellow board
 pinIt: true
 ---
-![](/images/recipes/nutty-granola-bars/granola-chili-bf-7.jpg "1500x999")
+![Close-up of granola bar slab with chocolate and peanut butter drizzle cut into bars](/images/recipes/nutty-granola-bars/granola-chili-bf-7.jpg "1500x999")
 
 #### <span class="periwinkle">Perfect quick breakfast or snack for any family.</span>
 

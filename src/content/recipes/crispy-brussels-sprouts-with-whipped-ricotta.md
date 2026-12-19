@@ -6,10 +6,10 @@ image:
   src: /images/recipes/crispy-brussels-sprouts-with-whipped-ricotta/cover.jpg
   width: 999
   height: 1500
-  alt: Crispy Brussels Sprouts with Whipped Ricotta
+  alt: Crispy charred Brussels sprouts piled over whipped ricotta on a white plate
 pinIt: true
 ---
-![](/images/recipes/crispy-brussels-sprouts-with-whipped-ricotta/whippedricotta.jpg "1500x999")
+![Overhead view of dark, crispy roasted Brussels sprouts on a round pale plate](/images/recipes/crispy-brussels-sprouts-with-whipped-ricotta/whippedricotta.jpg "1500x999")
 
 #### <span class="periwinkle">Not every recipe needs to be complex—delicious is more than enough.</span>
 

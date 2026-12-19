@@ -6,10 +6,10 @@ image:
   src: /images/recipes/sunny-tomato-proscuitto-amp-whipped-ricotta-pasta/cover.jpg
   width: 1500
   height: 999
-  alt: Sunny Tomato, Proscuitto & Whipped Ricotta Pasta
+  alt: Rigatoni in tomato sauce topped with whipped ricotta, prosciutto and torn basil in a bowl
 pinIt: true
 ---
-![](/images/recipes/sunny-tomato-proscuitto-amp-whipped-ricotta-pasta/whippedricotta-7.jpg "1500x999")
+![Overhead view of tomato rigatoni with dollops of ricotta, prosciutto slices and basil](/images/recipes/sunny-tomato-proscuitto-amp-whipped-ricotta-pasta/whippedricotta-7.jpg "1500x999")
 
 #### <span class="periwinkle">An easy and delicious weeknight meal.</span>
 

@@ -6,10 +6,10 @@ image:
   src: /images/recipes/carrot-cake/cover.jpg
   width: 1500
   height: 1500
-  alt: Carrot Cake
+  alt: Carrot cake cupcakes with piped cream cheese frosting swirls on a wooden serving tray
 pinIt: true
 ---
-![](/images/recipes/carrot-cake/carrotcake-4.jpg "1500x1200")
+![Carrot cupcakes topped with swirled cream cheese frosting on an octagonal wooden tray](/images/recipes/carrot-cake/carrotcake-4.jpg "1500x1200")
 
 #### <span class="periwinkle">For my Nonnie, who adores carrot cake.</span>
 

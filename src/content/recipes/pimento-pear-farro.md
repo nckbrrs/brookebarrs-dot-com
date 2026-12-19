@@ -6,10 +6,10 @@ image:
   src: /images/recipes/pimento-pear-farro/cover.jpg
   width: 1500
   height: 999
-  alt: Pimento & Pear Farro
+  alt: Close-up of farro salad topped with sliced pear, chopped pistachios and grated cheese
 pinIt: true
 ---
-![](/images/recipes/pimento-pear-farro/dinner-bf-5.jpg "1500x843")
+![Bowl of farro with sliced pear and chopped pistachios scattered on top](/images/recipes/pimento-pear-farro/dinner-bf-5.jpg "1500x843")
 
 #### <span class="periwinkle">Fresh & tasty side for any meal or dinner party.</span>
 

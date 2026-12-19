@@ -6,10 +6,10 @@ image:
   src: /images/recipes/hamburger-sandwich-buns/cover.jpg
   width: 1500
   height: 926
-  alt: Hamburger & Sandwich Buns
+  alt: Burger on a sesame-topped homemade bun with pimento cheese, pickled red onion and greens
 pinIt: true
 ---
-![](/images/recipes/hamburger-sandwich-buns/dinner-bf-20-buns.jpg "1500x843")
+![Stacked burger on a glossy sesame bun with pimento cheese, red onion and greens](/images/recipes/hamburger-sandwich-buns/dinner-bf-20-buns.jpg "1500x843")
 
 #### <span class="periwinkle">Easy, delicious buns for any occasion.</span>
 

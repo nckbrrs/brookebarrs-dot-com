@@ -6,10 +6,10 @@ image:
   src: /images/recipes/spinach-ricotta-ravioli/cover.jpg
   width: 1500
   height: 996
-  alt: Spinach & Ricotta Ravioli
+  alt: Flour-dusted uncooked ravioli with crimped edges laid out close together
 pinIt: true
 ---
-![](/images/recipes/spinach-ricotta-ravioli/dinner-bf-25.jpg "1500x843")
+![Close-up of homemade ravioli with fluted edges dusted in flour](/images/recipes/spinach-ricotta-ravioli/dinner-bf-25.jpg "1500x843")
 
 #### <span class="periwinkle">Honestly, nothing is better than pasta.</span>
 

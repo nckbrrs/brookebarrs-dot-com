@@ -6,10 +6,10 @@ image:
   src: /images/recipes/winter-chili/cover.jpg
   width: 1500
   height: 999
-  alt: Winter Chili
+  alt: Pot of red chili with small bowls of diced bacon and sour cream beside it
 pinIt: true
 ---
-![](/images/recipes/winter-chili/granola-chili-bf-21.jpg "1500x999")
+![Bowl of chili topped with corn chips and an egg, surrounded by broccoli, muffins and toppings](/images/recipes/winter-chili/granola-chili-bf-21.jpg "1500x999")
 
 #### <span class="periwinkle">Easy and delicious dinner for a cold winter night.</span>
 
@@ -49,7 +49,7 @@ Cayenne Pepper
 
 3 Tbsp lime juice
 
-![](/images/recipes/winter-chili/granola-chili-bf-12.jpg "1500x843")
+![Pot of chili on a table with bacon, sour cream, roasted broccoli and corn muffins](/images/recipes/winter-chili/granola-chili-bf-12.jpg "1500x843")
 
 ### **Instructions**
 

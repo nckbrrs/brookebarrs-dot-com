@@ -6,9 +6,9 @@ image:
   src: /images/recipes/pumpkin-donuts/cover.jpg
   width: 1131
   height: 1500
-  alt: Pumpkin Donuts
+  alt: Pile of cinnamon-sugar coated pumpkin donuts on a counter
 ---
-![](/images/recipes/pumpkin-donuts/pumkindonuts.jpg "1500x1413")
+![Close-up of cinnamon-sugar coated cake donuts stacked together](/images/recipes/pumpkin-donuts/pumkindonuts.jpg "1500x1413")
 
 #### <span class="periwinkle">The perfect fall donut.</span>
 

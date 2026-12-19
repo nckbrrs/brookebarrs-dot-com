@@ -6,12 +6,12 @@ image:
   src: /images/recipes/welcome/cover.jpg
   width: 1500
   height: 1199
-  alt: Welcome
+  alt: Glasses of red and sparkling wine beside a plate topped with browned, melted white topping
 excerpt: Welcome to my digital journey! I’ll be documenting the process of making some of my favorite recipes as well as some new, stretching recipes and hope to soon add a few of my own to the mix.
 ---
 <figure class="overlap">
 
-![](/images/recipes/welcome/bf-headshot.jpg "1200x1500")
+![Smiling woman in glasses and a denim apron holding a plate of croissants in a kitchen](/images/recipes/welcome/bf-headshot.jpg "1200x1500")
 
 <figcaption>
 
