@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Photos are served as static files; functions don't need copies. Without this, the build-time read in
+  // src/lib/blur-placeholder.ts makes Next pack all of /public into five functions (400+ MB each).
+  outputFileTracingExcludes: { "/*": ["./public/**/*"] },
   // Photos are resized during the build, not by Vercel: its free plan allows 5,000 resizes a month, and
   // with 500+ photos at up to 15 widths each this site used them all, after which photos stopped loading.
   images: {
