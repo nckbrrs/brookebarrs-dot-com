@@ -1,11 +1,18 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Photos are resized during the build, not by Vercel: its free plan allows 5,000 resizes a month, and
+  // with 500+ photos at up to 15 widths each this site used them all, after which photos stopped loading.
   images: {
-    // Keep resized photos cached for 31 days, not 4 hours. Photos in /public carry no cache
-    // lifetime of their own, so on a quiet site most visits would otherwise wait for a fresh resize.
-    // (A photo replaced under the same file name can show the old copy for up to that long.)
-    minimumCacheTTL: 2678400,
+    loader: "custom",
+    loaderFile: "./src/lib/image-loader.ts",
+    deviceSizes: [640, 1080, 1920],
+    imageSizes: [],
+  },
+  turbopack: {
+    rules: {
+      "*.{jpg,jpeg,png}": { condition: { path: /^public\/images\// }, loaders: ["./scripts/photo-import.mjs"], as: "*.js" },
+    },
   },
   // Both addresses serve the site, so www sends people (and search engines) to the one real address.
   async redirects() {

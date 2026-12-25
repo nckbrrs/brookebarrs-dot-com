@@ -16,6 +16,7 @@ src/
   content/        the data: nav and social links
   lib/            utilities
 public/images/    photos, logos, starbursts
+scripts/          resizes the photos before each build
 ```
 
 ## Fonts
