@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Photos are served as static files; functions don't need copies. Without this, the build-time read in
+  // src/lib/blur-placeholder.ts makes Next pack all of /public into five functions (400+ MB each).
+  outputFileTracingExcludes: { "/*": ["./public/**/*"] },
   images: {
     // Keep resized photos cached for 31 days, not 4 hours. Photos in /public carry no cache
     // lifetime of their own, so on a quiet site most visits would otherwise wait for a fresh resize.
